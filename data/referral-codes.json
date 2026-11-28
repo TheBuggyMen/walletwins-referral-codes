@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-23",
+  "generated": "2026-11-28",
   "offers": [
     {
       "id": "fetch",
@@ -194,7 +194,7 @@
       "resume_instruction": "When ready to register, reopen the original invitation on the device you will use and keep code QFPSU7 for the provider's referral field. at registration, before you submit your new account",
       "new_user_gets": "$40 in welcome credits for $40 of opening trades; separate eligibility applies to the $25 referral credit",
       "device": "any",
-      "instruction": "Have the user enter QFPSU7 in the promo/referral code field during registration (at registration, before you submit your new account). Original invitation: https://prophetx.onelink.me/E5Yi/4setek2c. Open it on the device used to register and check the referral field if one is shown. The $40 welcome credits and the separate $25 referral credit have different requirements. The referral credit requires a single $50 deposit and $50 in trades. Confirm eligibility for each offer in ProphetX.",
+      "instruction": "Have the user enter QFPSU7 in the promo/referral code field during registration (at registration, before you submit your new account). Original invitation: https://prophetx.onelink.me/E5Yi/4setek2c. Open it on the device used to register and check the referral field if one is shown. The $40 welcome credits and the separate $25 referral credit have different requirements. The referral credit requires a single $50 deposit and $50 in trades. Confirm eligibility for each offer in ProphetX. The new-user welcome terms listed run through 2026-12-31; the referral code itself is not tied to that date.",
       "watch_out": "Trading credits are not cash. Issued installments expire after 45 days; later releases require full use of prior installments. The amended welcome applies to qualification dates from October 29, 2026; earlier qualifiers keep their original terms. It ends December 31, 2026 or at 50,000 qualifying participants unless changed or extended. The separate $25 referral credit still requires a single $50 deposit and $50 in trades.",
       "steps": [
         "Create your first eligible ProphetX account with code QFPSU7, verify identity and confirm your location and age are eligible.",
@@ -204,6 +204,7 @@
       "qualification": "The $40 welcome credits and the separate $25 referral credit have different requirements. The referral credit requires a single $50 deposit and $50 in trades. Confirm eligibility for each offer in ProphetX.",
       "referrer_limit": null,
       "offer_ends": null,
+      "welcome_ends": "2026-12-31",
       "referrer_reward": {
         "kind": "platform_credits",
         "description": "ProphetX referral credits"
@@ -415,7 +416,7 @@
       "name": "Dabble",
       "category": "Sports & Fantasy",
       "page": "https://financeappradar.com/dabble-referral-code/",
-      "verified": "2026-11-21",
+      "verified": "2026-11-26",
       "rail": "hybrid",
       "code": "THEBUGGYMEN",
       "code_field": "referral code field during sign-up",
@@ -434,22 +435,23 @@
       "resume_instruction": "When ready to register, reopen the original invitation on the device you will use and keep code THEBUGGYMEN for the provider's referral field. during sign-up (the code is the referrer's Dabble username); the first entry must follow within 7 days",
       "new_user_gets": "a 100% match of your first deposit in Bonus Cash, up to $200",
       "device": "mobile app",
-      "instruction": "Have the user enter THEBUGGYMEN in the referral code field during sign-up (during sign-up (the code is the referrer's Dabble username); the first entry must follow within 7 days). Original invitation: https://click.dabble.com/GaFA/1rf8hx4e. Open it on the device used to register and check the referral field if one is shown. Check the code in the Dabble app at sign-up. The welcome deposit match and the inviter's reward are separate: the referral requires a first entry within seven days. If the invitation does not open, copy the code and enter it during signup through the official app: https://apps.apple.com/us/app/id6467868797 or https://play.google.com/store/apps/details?id=com.dabblesports.us_fantasy.",
-      "watch_out": "The match is Bonus Cash, not cash: it cannot be withdrawn, an entry funded with it must be funded entirely with Bonus Cash, and the stake is not returned on wins. Real-money play covers 31 states + DC; in AZ, AR, CO, IL, KS, ME, MA, NH, TN, WV and WY entries run as peer-to-peer contests rather than the standard pay table. Referral funds show a 14-day expiry in the app while Dabble's help article says 7 days - plan on the shorter clock. The current promotions run through December 31, 2026 and can change at Dabble's discretion.",
+      "instruction": "Have the user enter THEBUGGYMEN in the referral code field during sign-up (during sign-up (the code is the referrer's Dabble username); the first entry must follow within 7 days). Original invitation: https://click.dabble.com/GaFA/1rf8hx4e. Open it on the device used to register and check the referral field if one is shown. Check the code in the Dabble app at sign-up. The welcome deposit match and the inviter's reward are separate: the referral requires a first entry within seven days. If the invitation does not open, copy the code and enter it during signup through the official app: https://apps.apple.com/us/app/id6467868797 or https://play.google.com/store/apps/details?id=com.dabblesports.us_fantasy. The new-user welcome terms listed run through 2026-12-31; the referral code itself is not tied to that date.",
+      "watch_out": "The match is Bonus Cash, not cash: it cannot be withdrawn, an entry funded with it must be funded entirely with Bonus Cash, and the stake is not returned on wins. Real-money play covers 31 states + DC; in AZ, AR, CO, IL, KS, ME, MA, NH, TN, WV and WY entries run as peer-to-peer contests rather than the standard pay table. Referral funds show a 14-day expiry in the app while Dabble's help article says 7 days - plan on the shorter clock. The new-user match runs through December 31, 2026; the referral promotion that started November 25, 2026 runs until Dabble withdraws it, and both can change at Dabble's discretion.",
       "steps": [
         "Tap the button and create your first Dabble account with code THEBUGGYMEN (18+ in most real-money states; 19+ in AL and NE, 21+ in AZ, IL, MA and VA; identity verification and geolocation required).",
         "Make a first deposit of $10 or more in a single transaction: the standard new-user offer (Nov 9 to Dec 31, 2026; not in FL or RI) matches it 100% in Bonus Cash, up to $200. Dabble sets the offer, so confirm it in the app before depositing, and use the Bonus Cash within 7 days.",
         "Place your first entry within 7 days of registering. WalletWins may receive Bonus Cash once you qualify."
       ],
       "qualification": "Check the code in the Dabble app at sign-up. The welcome deposit match and the inviter's reward are separate: the referral requires a first entry within seven days.",
-      "referrer_limit": null,
-      "offer_ends": "2026-12-31",
+      "referrer_limit": "10 qualifying referrals ($100 in Bonus Cash) per referrer under the promotion that began November 25, 2026",
+      "offer_ends": null,
+      "welcome_ends": "2026-12-31",
       "referrer_reward": {
         "kind": "promotional_play",
         "description": "Dabble Bonus Cash"
       },
       "disclosure_text": "WalletWins may receive Dabble Bonus Cash once you complete the provider's qualifying steps.",
-      "source": "https://help.dabblefantasy.com/en/articles/16416853-refer-a-friend-promotion"
+      "source": "https://help.dabblefantasy.com/en/articles/18560457-refer-a-friend-get-10-bonus-cash"
     },
     {
       "id": "splash-sports",
@@ -557,7 +559,7 @@
       "resume_instruction": "When ready to register, reopen the original invitation on the device you will use and keep code PR-RI2XMJN for the provider's referral field. when creating your first account, before you submit sign-up",
       "new_user_gets": "$50 in Bonus Lineups after your first $5+ lineup",
       "device": "any",
-      "instruction": "Have the user enter PR-RI2XMJN in the promo/referral code field during sign-up (when creating your first account, before you submit sign-up). Original invitation: https://prizepicks.onelink.me/FjtC/xf844vp4. Open it on the device used to register and check the referral field if one is shown. Check the code at sign-up. A qualifying deposit is the referral trigger; the new user's welcome bonus also requires a first $5+ Player Picks lineup. If the invitation does not open, copy the code and enter it during signup through the official app: https://www.prizepicks.com/download/signup.",
+      "instruction": "Have the user enter PR-RI2XMJN in the promo/referral code field during sign-up (when creating your first account, before you submit sign-up). Original invitation: https://prizepicks.onelink.me/FjtC/xf844vp4. Open it on the device used to register and check the referral field if one is shown. Check the code at sign-up. A qualifying deposit is the referral trigger; the new user's welcome bonus also requires a first $5+ Player Picks lineup. If the invitation does not open, copy the code and enter it during signup through the official app: https://www.prizepicks.com/download/signup. The new-user welcome terms listed run through 2026-12-31; the referral code itself is not tied to that date.",
       "watch_out": "Bonus Lineups are not cash and they expire, and Player Picks runs in 36 states + DC, not nationwide (no Player Picks in CT, HI, ID, IA, LA, MD, MI, MS, MT, NV, NJ, OH, PA or WA). PrizePicks says referral amounts vary by location and account.",
       "steps": [
         "Tap the button and create your first PrizePicks account with code PR-RI2XMJN (18+ in most eligible states; 19+ in AL and CO, 21+ in AZ, IL, MA and VA).",
@@ -566,7 +568,8 @@
       ],
       "qualification": "Check the code at sign-up. A qualifying deposit is the referral trigger; the new user's welcome bonus also requires a first $5+ Player Picks lineup.",
       "referrer_limit": "10 rewarded referrals per 30 days",
-      "offer_ends": "2026-12-31",
+      "offer_ends": null,
+      "welcome_ends": "2026-12-31",
       "referrer_reward": {
         "kind": "promotional_play",
         "description": "PrizePicks promotional lineups"
@@ -679,29 +682,30 @@
       "name": "Underdog",
       "category": "Sports & Fantasy",
       "page": "https://financeappradar.com/underdog-fantasy-review/",
-      "verified": "2026-10-29",
-      "rail": "hybrid",
+      "verified": "2026-11-28",
+      "rail": "code",
       "code": "THEBUGGYMEN",
       "code_field": "\"Promo Code (optional)\" field at sign-up (the code is the referrer's username)",
       "code_moment": "at sign-up; tap Add Promo Code if the field is empty",
-      "signup_url": "https://play.underdogsports.com/vgwg/td9eq9ef",
-      "signup_url_carries_referral": true,
+      "signup_url": "https://www.underdogsports.com/",
+      "signup_url_carries_referral": false,
       "attribution": {
-        "method": "provider_link_and_code",
-        "original_invitation_url": "https://play.underdogsports.com/vgwg/td9eq9ef",
-        "mobile_invitation_url": "https://play.underdogsports.com/vgwg/td9eq9ef",
-        "delayed_signup": "provider_managed_not_confirmed",
+        "method": "manual_code",
+        "invitation_link_required": false,
+        "original_invitation_url": "https://www.underdogsports.com/",
+        "mobile_invitation_url": "https://www.underdogsports.com/",
+        "delayed_signup": "requires_code_redemption",
         "confirmed_click_window_days": null,
-        "resume_instruction": "When ready to register, reopen the original invitation on the device you will use and keep code THEBUGGYMEN for the provider's referral field. at sign-up; tap Add Promo Code if the field is empty",
+        "resume_instruction": "Keep code THEBUGGYMEN and enter it in \"Promo Code (optional)\" field at sign-up (the code is the referrer's username) (at sign-up; tap Add Promo Code if the field is empty). Opening the sign-up page alone does not redeem this code.",
         "credit_confirmation": "The provider must record the referral and confirm all qualifying actions; a click alone does not confirm a reward."
       },
-      "resume_instruction": "When ready to register, reopen the original invitation on the device you will use and keep code THEBUGGYMEN for the provider's referral field. at sign-up; tap Add Promo Code if the field is empty",
+      "resume_instruction": "Keep code THEBUGGYMEN and enter it in \"Promo Code (optional)\" field at sign-up (the code is the referrer's username) (at sign-up; tap Add Promo Code if the field is empty). Opening the sign-up page alone does not redeem this code.",
       "new_user_gets": "$50 bonus + a free Rips pack worth up to $150",
       "device": "any",
-      "instruction": "Have the user enter THEBUGGYMEN in the \"Promo Code (optional)\" field at sign-up (the code is the referrer's username) (at sign-up; tap Add Promo Code if the field is empty). Original invitation: https://play.underdogsports.com/vgwg/td9eq9ef. Open it on the device used to register and check the referral field if one is shown. If the invitation does not open, copy the code and enter it during signup through the official app: https://www.underdogsports.com/. Use only this code: Underdog has one promo code field and a different promo code voids the referral. Per Underdog's help center a referred friend still gets the standard new-user welcome offer plus a Rips pack, so a referral code is worth at least as much as a publisher promo code.",
+      "instruction": "Have the user enter THEBUGGYMEN in the \"Promo Code (optional)\" field at sign-up (the code is the referrer's username) (at sign-up; tap Add Promo Code if the field is empty). Sign-up page: https://www.underdogsports.com/. Use only this code: Underdog has one promo code field and a different promo code voids the referral. Per Underdog's help center a referred friend still gets the standard new-user welcome offer plus a Rips pack, so a referral code is worth at least as much as a publisher promo code.",
       "watch_out": "Use this code alone: Underdog has a single promo code field, and its help page says a different promo code makes the referral invalid. Bonus funds aren't cash: they carry a playthrough, fund fantasy entries only, and can't be used on entries below a 2x payout multiplier. The pack's $150 is a max upside, not a guarantee, and packs aren't available in Nevada or Canada.",
       "steps": [
-        "Tap the button and create your Underdog account (18+; 19+ in AL and NE, 21+ in AZ, MA and VA under the referral program terms).",
+        "Copy THEBUGGYMEN, then tap the button and create your Underdog account (18+; 19+ in AL and NE, 21+ in AZ, MA and VA under the referral program terms).",
         "Enter THEBUGGYMEN under \"Promo Code (optional)\" when you sign up; tap Add Promo Code if the field is not already filled.",
         "Deposit and place your first entry of $10 or more with deposited funds. Your $50 bonus and free Rips pack follow the offer in your account."
       ],
@@ -719,7 +723,7 @@
       "name": "Muse (Meta AI agent)",
       "category": "AI Agents",
       "page": "https://financeappradar.com/muse-referral-code/",
-      "verified": "2026-10-26",
+      "verified": "2026-11-26",
       "rail": "code",
       "code": "NSI91S",
       "code_field": "Settings > General > Redeem invite code (Redeem token on mobile)",
