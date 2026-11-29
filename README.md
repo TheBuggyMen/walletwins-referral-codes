@@ -45,11 +45,11 @@ A Polymarket US referral code is the invite code an existing Polymarket US user 
 
 ### What is a Fliff referral code?
 
-A Fliff referral code is the invite code an existing Fliff user shares so a new user can claim the welcome offer. Our Fliff referral code is **FEN2N**. Enter it in the Referral Code field during sign-up (before you finish registering). New users get Double Fliff Coins and bonus Fliff Cash on your first purchase when you join through this referral. Verified 2026-10-30. Details: https://financeappradar.com/fliff-referral-code/
+A Fliff referral code is the invite code an existing Fliff user shares so a new user can claim the welcome offer. Our Fliff referral code is **FEN2N**. Enter it in the Referral Code field during sign-up (before you finish registering). New users get Double Fliff Coins and bonus Fliff Cash on your first purchase when you join through this referral. Verified 2026-11-29. Details: https://financeappradar.com/fliff-referral-code/
 
 ### What is a ProphetX referral code?
 
-A ProphetX referral code is the invite code an existing ProphetX user shares so a new user can claim the welcome offer. Our ProphetX referral code is **QFPSU7**. Enter it in the promo/referral code field during registration (at registration, before you submit your new account). New users get $40 in welcome credits for $40 of opening trades; separate eligibility applies to the $25 referral credit. Verified 2026-10-30. Details: https://financeappradar.com/prophetx-referral-code/
+A ProphetX referral code is the invite code an existing ProphetX user shares so a new user can claim the welcome offer. Our ProphetX referral code is **QFPSU7**. Enter it in the promo/referral code field during registration (at registration, before you submit your new account). New users get $40 in welcome credits for $40 of opening trades; separate eligibility applies to the $25 referral credit. Verified 2026-11-29. Details: https://financeappradar.com/prophetx-referral-code/
 
 ### What is a ReBet referral code?
 
@@ -61,7 +61,7 @@ A ParlayPlay referral code is the invite code an existing ParlayPlay user shares
 
 ### What is a Courtside referral code?
 
-A Courtside referral code is the invite code an existing Courtside user shares so a new user can claim the welcome offer. Our Courtside referral code is **PJ108185**. Enter it in the referral code field during in-app sign-up (check or enter the code during sign-up, before your first Coins purchase). New users get 100 in free play - 50 in Free Picks for sports contests and 50 in Flex Spins for casino games - when your first Courtside Coins purchase of $10 or more carries code PJ108185. Verified 2026-10-30. Details: https://financeappradar.com/courtside-referral-code/
+A Courtside referral code is the invite code an existing Courtside user shares so a new user can claim the welcome offer. Our Courtside referral code is **PJ108185**. Enter it in the referral code field during in-app sign-up (check or enter the code during sign-up, before your first Coins purchase). New users get 100 in free play - 50 in Free Picks for sports contests and 50 in Flex Spins for casino games - when your first Courtside Coins purchase of $10 or more carries code PJ108185. Verified 2026-11-29. Details: https://financeappradar.com/courtside-referral-code/
 
 ### What is a Dogg House referral code?
 
@@ -98,4 +98,71 @@ A Muse referral code is the invite code an existing Muse user shares so a new us
 ### What is a Xiaomi MiMo referral code?
 
 A Xiaomi MiMo referral code is the invite code an existing Xiaomi MiMo user shares so a new user can claim the welcome offer. Our Xiaomi MiMo referral code is **8MK7HP**. Enter it in the invite code box in the console sidebar (within 3 days of creating the account; buy the first paid Token Plan within 30 days of binding the code). New users get 10% off your first paid MiMo Token Plan. Verified 2026-11-22. Details: https://financeappradar.com/xiaomi-mimo-v2-6-review/
+
+
+## ¿Cuál es el código de referido de cada app? (español)
+
+### ¿Qué es un código de referido de Fetch?
+
+Un código de referido de Fetch es el código de invitación que un usuario actual comparte para que una persona nueva reciba la oferta de bienvenida. Nuestro código de referido de Fetch es **33VCH3**. Introdúcelo en la casilla «Referral Code» al registrarte, o Account > Invite a Friend > Enter an Invite Code, antes de escanear tu primer recibo. Los usuarios nuevos reciben 2.000 puntos de bono. Verificado 2026-11-28. Página: https://financeappradar.com/es/codigo-de-referido-fetch/
+
+### ¿Qué es un código de referido de Polymarket US?
+
+Un código de referido de Polymarket US es el código de invitación que un usuario actual comparte para que una persona nueva reciba la oferta de bienvenida. Nuestro código de referido de Polymarket US es **thebuggymen**. Introdúcelo en el campo de código de referido durante el registro en Polymarket US (compruébalo aunque el enlace lo haya rellenado). Los usuarios nuevos reciben $25 en fondos para operar al cumplir los requisitos del referido. Verificado 2026-11-22. Página: https://financeappradar.com/es/codigo-de-referido-polymarket/
+
+### ¿Qué es un código de referido de Fliff?
+
+Un código de referido de Fliff es el código de invitación que un usuario actual comparte para que una persona nueva reciba la oferta de bienvenida. Nuestro código de referido de Fliff es **FEN2N**. Introdúcelo en el campo «Referral Code» durante el registro, antes de terminarlo. Los usuarios nuevos reciben el doble de Fliff Coins y Fliff Cash extra en tu primera compra al unirte con este código. Verificado 2026-11-29. Página: https://financeappradar.com/es/codigo-de-referido-fliff/
+
+### ¿Qué es un código de referido de ProphetX?
+
+Un código de referido de ProphetX es el código de invitación que un usuario actual comparte para que una persona nueva reciba la oferta de bienvenida. Nuestro código de referido de ProphetX es **QFPSU7**. Introdúcelo en el campo «promo/referral code» al registrarte, antes de enviar tu cuenta. Los usuarios nuevos reciben $40 en créditos de bienvenida por $40 de primeras operaciones; el crédito de referido de $25 tiene requisitos aparte. Verificado 2026-11-29. Página: https://financeappradar.com/es/codigo-de-referido-prophetx/
+
+### ¿Qué es un código de referido de ReBet?
+
+Un código de referido de ReBet es el código de invitación que un usuario actual comparte para que una persona nueva reciba la oferta de bienvenida. Nuestro código de referido de ReBet es **U-EL1-ABP-4P**. Introdúcelo en el campo de código de referido cuando la app lo pide al registrarte. Los usuarios nuevos reciben un 100 % de tu primer paquete, hasta $100. Verificado 2026-11-21. Página: https://financeappradar.com/es/codigo-de-referido-rebet/
+
+### ¿Qué es un código de referido de ParlayPlay?
+
+Un código de referido de ParlayPlay es el código de invitación que un usuario actual comparte para que una persona nueva reciba la oferta de bienvenida. Nuestro código de referido de ParlayPlay es **thebuggymen**. Introdúcelo en el campo de código de referido al registrarte (el código es el nombre de usuario de quien te invita). Los usuarios nuevos reciben la bienvenida estándar: una Free Entry o un Free Pack de $1 al registrarte y un 100 % de tu primer depósito, hasta $100 en Promo Funds. Verificado 2026-11-16. Página: https://financeappradar.com/es/codigo-de-referido-parlayplay/
+
+### ¿Qué es un código de referido de Courtside?
+
+Un código de referido de Courtside es el código de invitación que un usuario actual comparte para que una persona nueva reciba la oferta de bienvenida. Nuestro código de referido de Courtside es **PJ108185**. Introdúcelo en el campo de código de referido al registrarte en la app, antes de tu primera compra de Coins. Los usuarios nuevos reciben 100 en juego gratis (50 en Free Picks y 50 en Flex Spins) cuando tu primera compra de Courtside Coins de $10 o más lleva el código. Verificado 2026-11-29. Página: https://financeappradar.com/es/codigo-de-referido-courtside/
+
+### ¿Qué es un código de referido de Dogg House?
+
+Un código de referido de Dogg House es el código de invitación que un usuario actual comparte para que una persona nueva reciba la oferta de bienvenida. Nuestro código de referido de Dogg House es **U-ZEF-VAL-M2**. Introdúcelo en el campo de código de referido cuando la app lo pide al registrarte. Los usuarios nuevos reciben la oferta estándar de bienvenida: 1.000 Dogg Coins y 1 Dogg Cash al registrarte, y un 50 % extra de Dogg Cash en tu primera compra, hasta $100. Verificado 2026-11-21. Página: https://financeappradar.com/es/codigo-de-referido-dogg-house/
+
+### ¿Qué es un código de referido de Dabble?
+
+Un código de referido de Dabble es el código de invitación que un usuario actual comparte para que una persona nueva reciba la oferta de bienvenida. Nuestro código de referido de Dabble es **THEBUGGYMEN**. Introdúcelo en el campo de código de referido al registrarte (el código es el nombre de usuario de quien te invita). Los usuarios nuevos reciben un 100 % de tu primer depósito en Bonus Cash, hasta $200. Verificado 2026-11-26. Página: https://financeappradar.com/es/codigo-de-referido-dabble/
+
+### ¿Qué es un código de referido de Splash Sports?
+
+Un código de referido de Splash Sports es el código de invitación que un usuario actual comparte para que una persona nueva reciba la oferta de bienvenida. Nuestro código de referido de Splash Sports es **SX6ZWM**. Introdúcelo en el campo de código de referido al registrarte, antes de enviar el registro. Los usuarios nuevos reciben $10 en crédito de Splash cuando se cierra tu primer concurso de $10 o más. Verificado 2026-11-23. Página: https://financeappradar.com/es/codigo-de-referido-splash-sports/
+
+### ¿Qué es un código de referido de FlexBets?
+
+Un código de referido de FlexBets es el código de invitación que un usuario actual comparte para que una persona nueva reciba la oferta de bienvenida. Nuestro código de referido de FlexBets es **2BB83B4F**. Introdúcelo en el campo de código de referido al registrarte en la app (el registro es solo por la app). Los usuarios nuevos reciben $20 en juego promocional tras tu primer depósito ($10 mínimo) y $10 jugados. Verificado 2026-11-23. Página: https://financeappradar.com/es/codigo-de-referido-flexbets/
+
+### ¿Qué es un código de referido de PrizePicks?
+
+Un código de referido de PrizePicks es el código de invitación que un usuario actual comparte para que una persona nueva reciba la oferta de bienvenida. Nuestro código de referido de PrizePicks es **PR-RI2XMJN**. Introdúcelo en el campo «promo/referral code» al crear tu cuenta, antes de enviar el registro. Los usuarios nuevos reciben $50 en Bonus Lineups tras tu primera alineación de $5 o más. Verificado 2026-11-21. Página: https://financeappradar.com/es/codigo-de-referido-prizepicks/
+
+### ¿Qué es un código de referido de Manus?
+
+Un código de referido de Manus es el código de invitación que un usuario actual comparte para que una persona nueva reciba la oferta de bienvenida. Nuestro código de referido de Manus es **CVKGXD09ZA6AEN1**. Introdúcelo en la casilla de canje en manus.im/redeem, justo después de registrarte (si abres primero el enlace de invitación, se aplica solo). Los usuarios nuevos reciben 500 créditos extra al registrarte, además del paquete gratuito estándar (1.000 créditos al registrarte y 300 al día). Verificado 2026-11-21. Página: https://financeappradar.com/es/codigo-de-referido-manus/
+
+### ¿Qué es un código de referido de Underdog?
+
+Un código de referido de Underdog es el código de invitación que un usuario actual comparte para que una persona nueva reciba la oferta de bienvenida. Nuestro código de referido de Underdog es **THEBUGGYMEN**. Introdúcelo en el campo «Promo Code (optional)» al registrarte (el código es el nombre de usuario de quien te invita). Los usuarios nuevos reciben $50 de bono más un sobre Rips gratis (valorado hasta $150) tras tu primera entrada de $10 o más. Verificado 2026-11-28. Página: https://financeappradar.com/es/codigo-de-referido-underdog/
+
+### ¿Qué es un código de referido de Muse (Meta AI)?
+
+Un código de referido de Muse (Meta AI) es el código de invitación que un usuario actual comparte para que una persona nueva reciba la oferta de bienvenida. Nuestro código de referido de Muse (Meta AI) es **NSI91S**. Introdúcelo en Ajustes > General > «Redeem invite code» (en el móvil, «Redeem token»), dentro de las 48 horas posteriores a crear tu cuenta. Los usuarios nuevos reciben 1.000 millones de tokens de Muse. Verificado 2026-11-26. Página: https://financeappradar.com/es/codigo-de-referido-muse/
+
+### ¿Qué es un código de referido de Xiaomi MiMo?
+
+Un código de referido de Xiaomi MiMo es el código de invitación que un usuario actual comparte para que una persona nueva reciba la oferta de bienvenida. Nuestro código de referido de Xiaomi MiMo es **8MK7HP**. Introdúcelo en la casilla de código de invitación en la barra lateral de la consola de MiMo. Los usuarios nuevos reciben un 10 % de descuento en tu primer Token Plan de pago de MiMo. Verificado 2026-11-22. Página: https://financeappradar.com/es/codigo-de-referido-xiaomi-mimo/
 
