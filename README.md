@@ -57,7 +57,7 @@ A ReBet referral code is the invite code an existing ReBet user shares so a new 
 
 ### What is a ParlayPlay referral code?
 
-A ParlayPlay referral code is the invite code an existing ParlayPlay user shares so a new user can claim the welcome offer. Our ParlayPlay referral code is **thebuggymen**. Enter it in the referral code field at sign-up (the code is the referrer's ParlayPlay username) (at sign-up; if it was missed, ParlayPlay support can add it afterwards). New users get the standard new-player welcome: a $1 Free Entry or a $1 Free Pack at sign-up (your choice), then a 100% first-deposit match up to $100 in Promo Funds. Verified 2026-11-16. Details: https://financeappradar.com/parlayplay-referral-code/
+A ParlayPlay referral code is the invite code an existing ParlayPlay user shares so a new user can claim the welcome offer. Our ParlayPlay referral code is **thebuggymen**. Enter it in the referral code field at sign-up (the code is the referrer's ParlayPlay username) (at sign-up; if it was missed, ParlayPlay support can add it afterwards). New users get the standard new-player welcome: a $1 Free Entry or a $1 Free Pack at sign-up (your choice), then a 50% deposit match paid in Free Entries (ParlayPlay’s current offer; no cap published). Verified 2026-12-15. Details: https://financeappradar.com/parlayplay-referral-code/
 
 ### What is a Courtside referral code?
 
@@ -73,7 +73,7 @@ A Dabble referral code is the invite code an existing Dabble user shares so a ne
 
 ### What is a Splash Sports referral code?
 
-A Splash Sports referral code is the invite code an existing Splash Sports user shares so a new user can claim the welcome offer. Our Splash Sports referral code is **SX6ZWM**. Enter it in the referral code field during sign-up (at sign-up; check the code on the invitation route before submitting). New users get $10 in Splash credit after your first $10+ contest locks. Verified 2026-11-23. Details: https://financeappradar.com/splash-sports-referral-code/
+A Splash Sports referral code is the invite code an existing Splash Sports user shares so a new user can claim the welcome offer. Our Splash Sports referral code is **SX6ZWM**. Enter it in the referral code field during sign-up (at sign-up; check the code on the invitation route before submitting). New users get $25 in Splash credit during the boosted Deck the Squad referral (standard $10) after your first $10+ contest locks. Verified 2026-12-15. Details: https://financeappradar.com/splash-sports-referral-code/
 
 ### What is a FlexBets referral code?
 
@@ -124,7 +124,7 @@ Un código de referido de ReBet es el código de invitación que un usuario actu
 
 ### ¿Qué es un código de referido de ParlayPlay?
 
-Un código de referido de ParlayPlay es el código de invitación que un usuario actual comparte para que una persona nueva reciba la oferta de bienvenida. Nuestro código de referido de ParlayPlay es **thebuggymen**. Introdúcelo en el campo de código de referido al registrarte (el código es el nombre de usuario de quien te invita). Los usuarios nuevos reciben la bienvenida estándar: una Free Entry o un Free Pack de $1 al registrarte y un 100 % de tu primer depósito, hasta $100 en Promo Funds. Verificado 2026-11-16. Página: https://financeappradar.com/es/codigo-de-referido-parlayplay/
+Un código de referido de ParlayPlay es el código de invitación que un usuario actual comparte para que una persona nueva reciba la oferta de bienvenida. Nuestro código de referido de ParlayPlay es **thebuggymen**. Introdúcelo en el campo de código de referido al registrarte (el código es el nombre de usuario de quien te invita). Los usuarios nuevos reciben la bienvenida estándar: una Free Entry o un Free Pack de $1 al registrarte y un match del 50 % de tu depósito pagado en Free Entries. Verificado 2026-12-15. Página: https://financeappradar.com/es/codigo-de-referido-parlayplay/
 
 ### ¿Qué es un código de referido de Courtside?
 
@@ -140,7 +140,7 @@ Un código de referido de Dabble es el código de invitación que un usuario act
 
 ### ¿Qué es un código de referido de Splash Sports?
 
-Un código de referido de Splash Sports es el código de invitación que un usuario actual comparte para que una persona nueva reciba la oferta de bienvenida. Nuestro código de referido de Splash Sports es **SX6ZWM**. Introdúcelo en el campo de código de referido al registrarte, antes de enviar el registro. Los usuarios nuevos reciben $10 en crédito de Splash cuando se cierra tu primer concurso de $10 o más. Verificado 2026-11-23. Página: https://financeappradar.com/es/codigo-de-referido-splash-sports/
+Un código de referido de Splash Sports es el código de invitación que un usuario actual comparte para que una persona nueva reciba la oferta de bienvenida. Nuestro código de referido de Splash Sports es **SX6ZWM**. Introdúcelo en el campo de código de referido al registrarte, antes de enviar el registro. Los usuarios nuevos reciben $25 en crédito de Splash durante el referido reforzado Deck the Squad (normalmente $10) cuando se cierra tu primer concurso de $10 o más. Verificado 2026-12-15. Página: https://financeappradar.com/es/codigo-de-referido-splash-sports/
 
 ### ¿Qué es un código de referido de FlexBets?
 
