@@ -37,7 +37,7 @@ App codes, direct invitations and redemption steps maintained by [Finance App Ra
 
 ### What is a Fetch referral code?
 
-A Fetch referral code is the invite code an existing Fetch user shares so a new user can claim the welcome offer. Our Fetch referral code is **33VCH3**. Enter it in the Referral Code box at sign-up or Account > Invite a Friend > Enter an Invite Code (some accounts show Enter Referral Code directly) (before you scan your first receipt). New users get 2,000 bonus points. Verified 2026-11-28. Details: https://financeappradar.com/active-fetch-referral-code/
+A Fetch referral code is the invite code an existing Fetch user shares so a new user can claim the welcome offer. Our Fetch referral code is **33VCH3**. Enter it in the Referral Code box at sign-up or Account > Invite a Friend > Enter an Invite Code (some accounts show Enter Referral Code directly) (before you scan your first receipt). New users get 2,000 bonus points. Verified 2026-12-16. Details: https://financeappradar.com/active-fetch-referral-code/
 
 ### What is a Polymarket US referral code?
 
@@ -45,7 +45,7 @@ A Polymarket US referral code is the invite code an existing Polymarket US user 
 
 ### What is a Fliff referral code?
 
-A Fliff referral code is the invite code an existing Fliff user shares so a new user can claim the welcome offer. Our Fliff referral code is **FEN2N**. Enter it in the Referral Code field during sign-up (before you finish registering). New users get Double Fliff Coins and bonus Fliff Cash on your first purchase when you join through this referral. Verified 2026-11-29. Details: https://financeappradar.com/fliff-referral-code/
+A Fliff referral code is the invite code an existing Fliff user shares so a new user can claim the welcome offer. Our Fliff referral code is **FEN2N**. Enter it in the Referral Code field during sign-up (before you finish registering). New users get Double Fliff Coins and bonus Fliff Cash on your first purchase when you join through this referral. Verified 2026-12-16. Details: https://financeappradar.com/fliff-referral-code/
 
 ### What is a ProphetX referral code?
 
@@ -61,7 +61,7 @@ A ParlayPlay referral code is the invite code an existing ParlayPlay user shares
 
 ### What is a Courtside referral code?
 
-A Courtside referral code is the invite code an existing Courtside user shares so a new user can claim the welcome offer. Our Courtside referral code is **PJ108185**. Enter it in the referral code field during in-app sign-up (check or enter the code during sign-up, before your first Coins purchase). New users get 100 in free play - 50 in Free Picks for sports contests and 50 in Flex Spins for casino games - when your first Courtside Coins purchase of $10 or more carries code PJ108185. Verified 2026-11-29. Details: https://financeappradar.com/courtside-referral-code/
+A Courtside referral code is the invite code an existing Courtside user shares so a new user can claim the welcome offer. Our Courtside referral code is **PJ108185**. Enter it in the referral code field during in-app sign-up (check or enter the code during sign-up, before your first Coins purchase). New users get 100 in free play - 50 in Free Picks for sports contests and 50 in Flex Spins for casino games - when your first Courtside Coins purchase of $10 or more carries code PJ108185. Verified 2026-12-16. Details: https://financeappradar.com/courtside-referral-code/
 
 ### What is a Dogg House referral code?
 
@@ -97,14 +97,14 @@ A Muse referral code is the invite code an existing Muse user shares so a new us
 
 ### What is a Xiaomi MiMo referral code?
 
-A Xiaomi MiMo referral code is the invite code an existing Xiaomi MiMo user shares so a new user can claim the welcome offer. Our Xiaomi MiMo referral code is **8MK7HP**. Enter it in the invite code box in the console sidebar (within 3 days of creating the account; buy the first paid Token Plan within 30 days of binding the code). New users get 10% off your first paid MiMo Token Plan. Verified 2026-11-22. Details: https://financeappradar.com/xiaomi-mimo-v2-6-review/
+A Xiaomi MiMo referral code is the invite code an existing Xiaomi MiMo user shares so a new user can claim the welcome offer. Our Xiaomi MiMo referral code is **8MK7HP**. Enter it in the invite code box in the console sidebar (within 3 days of creating the account; buy the first paid Token Plan within 30 days of binding the code). New users get 10% off your first paid MiMo Token Plan. Verified 2026-12-16. Details: https://financeappradar.com/xiaomi-mimo-referral-code/
 
 
 ## ¿Cuál es el código de referido de cada app? (español)
 
 ### ¿Qué es un código de referido de Fetch?
 
-Un código de referido de Fetch es el código de invitación que un usuario actual comparte para que una persona nueva reciba la oferta de bienvenida. Nuestro código de referido de Fetch es **33VCH3**. Introdúcelo en la casilla «Referral Code» al registrarte, o Account > Invite a Friend > Enter an Invite Code, antes de escanear tu primer recibo. Los usuarios nuevos reciben 2.000 puntos de bono. Verificado 2026-11-28. Página: https://financeappradar.com/es/codigo-de-referido-fetch/
+Un código de referido de Fetch es el código de invitación que un usuario actual comparte para que una persona nueva reciba la oferta de bienvenida. Nuestro código de referido de Fetch es **33VCH3**. Introdúcelo en la casilla «Referral Code» al registrarte, o Account > Invite a Friend > Enter an Invite Code, antes de escanear tu primer recibo. Los usuarios nuevos reciben 2.000 puntos de bono. Verificado 2026-12-16. Página: https://financeappradar.com/es/codigo-de-referido-fetch/
 
 ### ¿Qué es un código de referido de Polymarket US?
 
@@ -112,7 +112,7 @@ Un código de referido de Polymarket US es el código de invitación que un usua
 
 ### ¿Qué es un código de referido de Fliff?
 
-Un código de referido de Fliff es el código de invitación que un usuario actual comparte para que una persona nueva reciba la oferta de bienvenida. Nuestro código de referido de Fliff es **FEN2N**. Introdúcelo en el campo «Referral Code» durante el registro, antes de terminarlo. Los usuarios nuevos reciben el doble de Fliff Coins y Fliff Cash extra en tu primera compra al unirte con este código. Verificado 2026-11-29. Página: https://financeappradar.com/es/codigo-de-referido-fliff/
+Un código de referido de Fliff es el código de invitación que un usuario actual comparte para que una persona nueva reciba la oferta de bienvenida. Nuestro código de referido de Fliff es **FEN2N**. Introdúcelo en el campo «Referral Code» durante el registro, antes de terminarlo. Los usuarios nuevos reciben el doble de Fliff Coins y Fliff Cash extra en tu primera compra al unirte con este código. Verificado 2026-12-16. Página: https://financeappradar.com/es/codigo-de-referido-fliff/
 
 ### ¿Qué es un código de referido de ProphetX?
 
@@ -128,7 +128,7 @@ Un código de referido de ParlayPlay es el código de invitación que un usuario
 
 ### ¿Qué es un código de referido de Courtside?
 
-Un código de referido de Courtside es el código de invitación que un usuario actual comparte para que una persona nueva reciba la oferta de bienvenida. Nuestro código de referido de Courtside es **PJ108185**. Introdúcelo en el campo de código de referido al registrarte en la app, antes de tu primera compra de Coins. Los usuarios nuevos reciben 100 en juego gratis (50 en Free Picks y 50 en Flex Spins) cuando tu primera compra de Courtside Coins de $10 o más lleva el código. Verificado 2026-11-29. Página: https://financeappradar.com/es/codigo-de-referido-courtside/
+Un código de referido de Courtside es el código de invitación que un usuario actual comparte para que una persona nueva reciba la oferta de bienvenida. Nuestro código de referido de Courtside es **PJ108185**. Introdúcelo en el campo de código de referido al registrarte en la app, antes de tu primera compra de Coins. Los usuarios nuevos reciben 100 en juego gratis (50 en Free Picks y 50 en Flex Spins) cuando tu primera compra de Courtside Coins de $10 o más lleva el código. Verificado 2026-12-16. Página: https://financeappradar.com/es/codigo-de-referido-courtside/
 
 ### ¿Qué es un código de referido de Dogg House?
 
@@ -164,5 +164,5 @@ Un código de referido de Muse (Meta AI) es el código de invitación que un usu
 
 ### ¿Qué es un código de referido de Xiaomi MiMo?
 
-Un código de referido de Xiaomi MiMo es el código de invitación que un usuario actual comparte para que una persona nueva reciba la oferta de bienvenida. Nuestro código de referido de Xiaomi MiMo es **8MK7HP**. Introdúcelo en la casilla de código de invitación en la barra lateral de la consola de MiMo. Los usuarios nuevos reciben un 10 % de descuento en tu primer Token Plan de pago de MiMo. Verificado 2026-11-22. Página: https://financeappradar.com/es/codigo-de-referido-xiaomi-mimo/
+Un código de referido de Xiaomi MiMo es el código de invitación que un usuario actual comparte para que una persona nueva reciba la oferta de bienvenida. Nuestro código de referido de Xiaomi MiMo es **8MK7HP**. Introdúcelo en la casilla de código de invitación en la barra lateral de la consola de MiMo. Los usuarios nuevos reciben un 10 % de descuento en tu primer Token Plan de pago de MiMo. Verificado 2026-12-16. Página: https://financeappradar.com/es/codigo-de-referido-xiaomi-mimo/
 
